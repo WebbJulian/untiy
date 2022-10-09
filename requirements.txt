@@ -1,0 +1,38 @@
+# Core dependencies
+flask>=2.0.0
+requests>=2.25.0
+cryptography>=3.4.0
+pycryptodome>=3.15.0
+
+# Development dependencies
+pytest>=6.0.0
+pytest-cov>=2.12.0
+black>=21.0.0
+flake8>=3.9.0
+mypy>=0.910
+
+# Testing dependencies
+unittest-xml-reporting>=3.0.0
+coverage>=5.5.0
+
+# Documentation dependencies
+sphinx>=4.0.0
+sphinx-rtd-theme>=0.5.0
+mkdocs>=1.2.0
+mkdocs-material>=7.0.0
+
+# Network dependencies
+aiohttp>=3.8.0
+websockets>=9.0.0
+
+# Utility dependencies
+click>=8.0.0
+rich>=10.0.0
+typer>=0.4.0
+
+# Optional: Solidity compiler
+# py-solc-x>=1.8.0
+
+# Optional: Additional crypto libraries
+# secp256k1>=0.13.0
+# keccak>=0.2.0
